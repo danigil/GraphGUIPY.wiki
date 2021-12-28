@@ -1,0 +1,4 @@
+In this GUI we used pygame to create all the buttons and make them work in iteration.
+For the "Click-listener" we defined with Tkinter a screen that asks the user for input on which node, edge or graph we will make the action or will use to do the algorithms on them. (for Example, the save button is a button that asks the user a name to save the graph as and check if the name is correct). To make the buttons works, we itterate on them and check if the mouse pos on them and change the color of this button to black to show us that this is the button we'll use if we click on the mouse. after that in the moment that we getting of the rect, the menu of buttons will close.
+On every commande on the graph we delete the old graph and print the new one.
+Obviously on every input that isn't like expected, the gui will print an error!
