@@ -45,14 +45,19 @@ Every graph has 2 lists of size 2 which they use to keep track of the bounding b
 ### Methods:
 - v_size, e_size
 These methods return the amount of vertex' and amount of edges respectively.
+
 - get_all-v, all_in_edges_of_node, all_out_edges_of_node
 These methods all serve as getters, the first for the dict that contains all the nodes, and the other two return a certain nodes' edges' dict.
-- get_mc</br>
+
+- get_mc
 Return the MC value of the graph.
+
 -add_edge, add_node, remove_node, remove_edge:
 Graph alteration methods, each of them does their respective action and returns True upon success, False upon failure.
+
 -is_exist_node, is_exist_edge
 return true if the specified node/edge exists in the graph's data, returns false otherwise.
+
 -get_node, get_edge
 simple getters.
 
