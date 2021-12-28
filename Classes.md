@@ -1,0 +1,20 @@
+# Classes
+In this page we will explain all the classes we use in the program.
+## Node (Located in DiGraph.py)
+This class is a basic representation of a node in a directed-weighted graph.
+
+### ID
+Every node has an integer as an ID, it is unique, no two nodes can have the same ID.
+
+### Position (pos)
+Every node has a tuple of two float values, representing the node's position on a 2d plane
+
+### Distance (dist)
+Every node has a float value named dist, we use it in our algorithms, specifically in dijkstra algorithm.
+
+### Edges (edges_in, edges_out)
+Every node has two dictionaries, edges_in keeps the Edge objects of nodes that connect _to_ it,
+edges_out keeps the Edge objects of nodes that it connects to them.
+It is Built as such: let d={k1,k2,k3,...} be a dictionary with keys k1,k2,k3, lets assume we're talking about an edges_out dict for a node with ID: 3,
+for every key: k_i, d[k_i] will hold the Edge object which has 3 as its source, and k_i as its destination.
+Whereas when we talk about an edges_in dict, d[k_i] will hold the Edge object which has k_i as its source, and 3 as its destination.
