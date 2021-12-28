@@ -24,11 +24,8 @@ Whereas when we talk about an edges_in dict, d[k_i] will hold the Edge object wh
 This class is a basic representation of an edge in a directed-weighted graph.
 In terms of methods, this class only has getters and setters.
 
-### Source (src)
-Every edge has an integer as source ID, meaning this Edge object originates in the Node objects associated with that ID.
-
-### Destination (dest)
-Every edge has an integer as destination ID, similarly to the source, meaning this Edge objects' destination is the Node object that's associated with that ID.
+### Source (src), Destination (dest)
+Every edge has two integers as source ID, and destination ID, meaning this Edge object originates in the Node object associated with that ID, goes to the node associated with the destination ID.
 
 ### Weight(weight)
 Every node has a float value named weight, it is used to represents the edge's weight.
