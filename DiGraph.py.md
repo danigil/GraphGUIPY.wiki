@@ -1,6 +1,6 @@
-# Classes
-In this page we will explain all the classes we use in the program.
-## Node (Located in DiGraph.py)
+# DiGraph
+In this page we will explain all the classes we use in the DiGraph file.
+## Node
 This class is a basic representation of a node in a directed-weighted graph.
 
 ### ID
